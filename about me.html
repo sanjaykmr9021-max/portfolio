@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>About Me</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #0f172a;
+            color: white;
+        }
+
+        /* Heading */
+
+        .main-heading {
+
+            text-align: center;
+            padding: 60px 20px 30px;
+
+        }
+
+        .main-heading h1 {
+
+            font-size: 55px;
+
+        }
+
+        .main-heading p {
+
+            margin-top: 10px;
+            color: #cbd5e1;
+            font-size: 20px;
+
+        }
+
+        /* Navigation */
+
+        .nav {
+
+            position: sticky;
+            top: 0;
+            background: #111827;
+            padding: 18px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            z-index: 1656;
+            box-shadow: 0 5px 10px rgba(0, 0, 0, .4);
+
+        }
+
+        .nav a {
+
+            text-decoration: none;
+            color: white;
+            background: #1e293b;
+            padding: 12px 22px;
+            border-radius: 30px;
+            transition: .3s;
+            font-weight: bold;
+
+        }
+
+        .nav a:hover {
+
+            background: #2563eb;
+            transform: translateY(-3px);
+
+        }
+
+        /* Sections */
+
+        section {
+
+            min-height: 170px;
+            padding: 80px 10%;
+            justify-content: center;
+
+        }
+
+        section h2 {
+
+            font-size: 45px;
+            margin-bottom: 25px;
+            color: #a82d24;
+
+        }
+
+        section p {
+
+            font-size: 20px;
+            line-height: 1.8;
+            color: #cbd6e0;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+
+        /* Cards */
+
+        .card {
+
+            margin-top: 30px;
+            background: #333844;
+            padding: 25px;
+            transition: .3s;
+
+        }
+
+       
+
+        /* Skills */
+
+        .skills {
+            text-align: center;
+            flex-wrap: wrap;
+            margin-top: 20px;
+
+        }
+
+        .skill {
+
+            background: #25b3eb;
+            padding: 13px 20px;
+            border-radius: 25px;
+            font-weight: bolder;;
+
+        }
+        .skill:hover{
+            color: #a82d24;
+        }
+        .skill::before{
+            content: "💻    ";
+        }
+
+        /* Button */
+
+        .btn {
+
+            display: inline-block;
+            margin-top: 35px;
+            text-decoration: none;
+            background: #38bdf8;
+            color: black;
+            padding: 15px 30px;
+            border-radius: 40px;
+            font-weight: bold;
+            transition: .3s;
+            width: fit-content;
+
+        }
+
+        .btn:hover {
+
+            transform: scale(1.05);
+
+        }
+
+        /* Footer */
+
+        footer {
+
+            text-align: center;
+            padding: 40px;
+            background: #020617;
+            color: #94a3b8;
+
+        }
+        .content {
+            position: relative;
+            z-index: 100;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+       }
+         .particle {
+
+            position: fixed;
+
+            bottom: -80px;
+
+            border-radius: 50%;
+
+            background: #38bdf8;
+
+            opacity: .25;
+
+            filter: blur(2px);
+
+            animation: float linear infinite;
+
+        }
+
+        @keyframes float {
+
+            0% {
+                transform: translateY(0);
+                opacity: 0;
+            }
+
+            10% {
+                opacity: .25;
+            }
+
+            50% {
+                opacity: .45;
+            }
+
+            100% {
+                transform: translateY(-120vh);
+                opacity: 0;
+            }
+
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="content">
+    
+
+    <div class="main-heading">
+
+        <h1>ABOUT ME</h1>
+
+        <p>Get to know the person behind the code.</p>
+
+    </div>
+
+
+    <div class="nav">
+
+        <a href="#about">About</a>
+
+        <a href="#journey">Journey</a>
+
+        <a href="#achievements">Achievements</a>
+
+        <a href="#skills">Skills</a>
+
+        <a href="#hire">Why Hire Me</a>
+
+        <a href="#services">Services</a>
+
+        <a href="#goals">Goals</a>
+
+    </div>
+
+
+
+    <section id="about">
+        <div class="container-fluid">
+
+            <p>
+
+                Hi, I'm <b>Sachin Nayak</b>, a passionate Front-End Web Developer with a strong interest in creating
+                modern, responsive, and user-friendly websites. I enjoy transforming ideas into interactive digital
+                experiences through clean design and efficient code. Every project helps me learn something new and
+                improve my skills as a developer.
+
+            </p>
+
+            <a class="btn" href="#journey">Read My Journey</a>
+
+        </div>
+
+    </section>
+
+
+
+    <section id="journey">
+
+        <h2>My Journey</h2>
+
+        <div class="card">
+
+            <p>
+
+
+My journey into web development began with a simple curiosity about how websites are built. What started as an interest
+soon became a passion for creating modern, interactive, and user-friendly digital experiences. <br><br>
+
+I started by learning the fundamentals of HTML, CSS, and JavaScript, practicing through personal projects and
+experimenting with new ideas. Each project taught me valuable lessons about design, problem-solving, and writing clean,
+organized code.
+<br><br>
+As I continued learning, I developed websites on different topics, improved my technical skills, and earned
+certifications that strengthened my confidence as a developer. Every challenge became an opportunity to grow and
+discover better ways to build and innovate.
+<br><br>
+Today, I continue exploring new technologies, refining my abilities, and creating projects that reflect my creativity
+and dedication. My goal is to become a skilled software engineer and contribute to meaningful digital solutions that
+make a positive impact.
+
+
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+    <section id="achievements">
+
+        <h2>Achievements</h2>
+
+        <div class="card">
+
+            <p>
+
+                🏆 Completed JavaScript learning programs and Bootstap.<br><br>
+
+                🏆 Developed multiple responsive websites.<br><br>
+
+                🏆 Continuously expanding my knowledge through practical projects and self-learning.
+
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+    <section id="skills">
+
+        <h2>Skills</h2>
+
+        <div class="skills">
+
+            <div class="skill">HTML</div><br>
+
+            <div class="skill">CSS</div><br>
+
+            <div class="skill">JavaScript</div><br>
+
+            <div class="skill">Responsive Design</div><br>
+
+            <div class="skill">UI Design</div><br>
+
+            <div class="skill">Problem Solving</div><br>
+
+        </div>
+
+    </section>
+
+
+
+    <section id="hire">
+
+        <h2>Why Hire Me</h2>
+
+        <div class="card">
+
+            <p>
+
+                I focus on writing clean code, creating attractive user interfaces, and continuously improving my
+                skills. I enjoy solving problems, learning quickly, and delivering websites that are responsive, modern,
+                and easy to use.
+
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+    <section id="services">
+
+        <h2>My Services</h2>
+
+        <div class="card">
+
+            <p>
+
+                ✔ Responsive Website Development<br><br>
+
+                ✔ Landing Page Design<br><br>
+
+                ✔ Portfolio Website Creation<br><br>
+
+                ✔ Front-End Development<br><br>
+
+                ✔ Website UI Improvement
+
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+    <section id="goals">
+
+        <h2>My Goals</h2>
+
+        <div class="card">
+
+            <p>
+
+                My goal is to become a highly skilled software engineer, build impactful digital products, and
+                continuously learn modern technologies while creating websites that provide excellent user experiences.
+
+            </p>
+
+            <a class="btn" href="#about">
+
+                Back to Top
+
+            </a>
+
+        </div>
+
+    </section>
+    <script>
+
+        for (let i = 0; i < 30; i++) {
+
+            const particle = document.createElement("div");
+
+            particle.classList.add("particle");
+
+            const size = Math.random() * 12 + 4;
+
+            particle.style.width = size + "px";
+            particle.style.height = size + "px";
+
+            particle.style.left = Math.random() * 100 + "vw";
+
+            particle.style.animationDuration = (8 + Math.random() * 10) + "s";
+
+            particle.style.animationDelay = (Math.random() * 8) + "s";
+
+            particle.style.opacity = (0.1 + Math.random() * 0.4);
+
+            const colors = [
+                "#38bdf8",
+                "#60a5fa",
+                "#818cf8",
+                "#22d3ee"
+            ];
+
+            particle.style.background =
+                colors[Math.floor(Math.random() * colors.length)];
+
+            document.body.appendChild(particle);
+
+        }
+
+    </script>
+
+
+
+
+    <footer>
+
+        © 2026 SN WEB DEVELOPERS | Designed by Sachin Nayak
+
+    </footer>
+    </div>
+
+</body>
+
+</html>
